@@ -1,0 +1,6 @@
+[
+  "parts {\n  text: \"System Info: My Chat ID is 7263561805. When I ask to save my contact, use this ID.\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"Understood.\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"Date will be 10pm 1 February 2026 and invite ridhamsuhagiya@gmail.com\\nv.suhagiya2002@gmail.com\\n\\nAlso notify them about this event\\n\\nEvent name: testing testing 3\\n\\nAlso send them the notification link\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"I can create the event \\\"testing testing 3\\\" with the summary \\\"testing testing 3\\\" starting on February 1, 2026, at 10:00 PM, and invite ridhamsuhagiya@gmail.com and v.suhagiya2002@gmail.com. However, I can\\'t send a \\\"notification link\\\" as there is no such functionality. I can send them a message about the event, but I need their chat IDs first. Would you like to proceed with creating the event?\"\n}\nrole: \"model\"\n"
+]
