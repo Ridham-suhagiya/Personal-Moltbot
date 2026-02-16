@@ -4,3 +4,6 @@ google-auth-oauthlib
 google-api-python-client
 python-dotenv
 pyobjc-framework-Contacts; sys_platform == 'darwin'
+fastapi
+uvicorn
+firebase-admin

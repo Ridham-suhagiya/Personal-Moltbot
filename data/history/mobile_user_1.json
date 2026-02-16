@@ -1,0 +1,6 @@
+[
+  "parts {\n  text: \"System Info: My Chat ID is mobile_user_1. When I ask to save my contact, use this ID.\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"Understood.\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"hello\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"Hello! How can I help you today?\"\n}\nrole: \"model\"\n"
+]

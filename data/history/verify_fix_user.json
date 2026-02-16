@@ -1,0 +1,14 @@
+[
+  "parts {\n  text: \"System Info: My Chat ID is verify_fix_user. When I ask to save my contact, use this ID.\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"Understood.\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"Hello bot, are you working?\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"Hello! Yes, I am working. How can I help you today?\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"What is the capital of France?\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"The capital of France is **Paris**.\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"Calculate 2 + 2\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"2 + 2 = 4\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"Tell me a short joke\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"Why don\\'t scientists trust atoms?\\n\\nBecause they make up everything!\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"Final check: Status?\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"My status is **operational**. I\\'m ready to assist you!\"\n}\nrole: \"model\"\n"
+]

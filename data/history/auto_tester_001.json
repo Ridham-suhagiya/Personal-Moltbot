@@ -1,0 +1,10 @@
+[
+  "parts {\n  text: \"System Info: My Chat ID is auto_tester_001. When I ask to save my contact, use this ID.\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"Understood.\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"Hello bot, are you working?\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"Yes, I am working and ready to assist you! How can I help you today?\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"Calculate 2 + 2\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"2 + 2 = 4\"\n}\nrole: \"model\"\n",
+  "parts {\n  text: \"What is the capital of France?\"\n}\nrole: \"user\"\n",
+  "parts {\n  text: \"The capital of France is Paris.\"\n}\nrole: \"model\"\n"
+]

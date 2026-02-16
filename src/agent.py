@@ -29,8 +29,9 @@ class PersonalAgent:
         
         self.model = genai.GenerativeModel(
             'gemini-2.5-flash-lite',
-            tools=self.tools
+            # tools=self.tools # Disabled temporarily due to invalid_grant (token expired)
         )
+        logger.info(f"Initialized GenerativeModel with: gemini-2.5-flash-lite")
         self.history_dir = Path(history_dir)
         self.history_dir.mkdir(parents=True, exist_ok=True)
         self._chats = {} # In-memory cache of chat sessions
@@ -74,11 +75,11 @@ class PersonalAgent:
             )
         return self._chats[user_id]
 
-    async def send_message(self, user_id: str, message_text: str):
+    def send_message(self, user_id: str, message_text: str):
         """Sends a message to the agent and gets a response."""
         chat = self.get_chat(user_id)
         try:
-            response = await chat.send_message_async(message_text)
+            response = chat.send_message(message_text)
             self._save_history(user_id, chat.history)
             
             # Check if response has text, otherwise fallback
